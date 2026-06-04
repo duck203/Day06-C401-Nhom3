@@ -2,6 +2,17 @@
 
 > Tìm vấn đề thật → gom bằng chứng → chốt một lát cắt nhỏ → viết thin SPEC → sẵn sàng build prototype trong Day 06.
 
+## Thông tin nhóm
+
+**Tên nhóm:** C1-Nhóm3
+
+| Họ tên | MSSV |
+|---|---|
+| Nguyễn Văn Dưỡng | 2A202600967 |
+| Phùng Hữu Uy | 2A202600886 |
+| Nguyễn Nhật Quang | 2A202600813 |
+| Lương Trung Đức | 2A2020600704 |
+
 Day 05 không phải một buổi học đầy đủ về AI Product Management. Đây là ngày **khởi động mini-hackathon Day 06**. Cuối ngày, nhóm chưa cần có prototype hoàn chỉnh, nhưng phải đủ rõ để sáng mai build ngay.
 
 ## Tài liệu trong folder này

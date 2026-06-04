@@ -4,7 +4,8 @@ Nộp kèm thin SPEC cuối Day 05.
 
 ## 1. Nhóm và track
 
-**Tên nhóm:** Nguyễn Văn Dưỡng · Phùng Hữu Uy · Nguyễn Nhật Quang  
+**Tên nhóm:** C1-Nhóm3  
+**Thành viên:** Nguyễn Văn Dưỡng (2A202600967) · Phùng Hữu Uy (2A202600886) · Nguyễn Nhật Quang (2A202600813) · Lương Trung Đức (2A2020600704)  
 **Track:** Tài chính cá nhân  
 **Product/app đã chọn:** MoMo — Moni  
 **Build slice đang nghĩ:** Trợ lý AI tài chính chat-based — user nhắn tin tự nhiên để ghi chép, phân loại và thống kê chi tiêu

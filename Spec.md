@@ -6,9 +6,14 @@
 
 ## Thông tin team
 
+**Tên nhóm:** C1-Nhóm3
+
 | Họ tên | MSSV |
 |--------|------|
-| Lương Đức | 2A202600704 |
+| Nguyễn Văn Dưỡng | 2A202600967 |
+| Phùng Hữu Uy | 2A202600886 |
+| Nguyễn Nhật Quang | 2A202600813 |
+| Lương Trung Đức | 2A2020600704 |
 
 ---
 
@@ -289,7 +294,7 @@ Team 4 người, mỗi người đảm nhận một track độc lập, phối h
 
 ---
 
-### 👤 Member 1 — Product & AI Design
+### 👤 Nguyễn Văn Dưỡng — Product & AI Design
 
 **Trách nhiệm chính:** Định nghĩa sản phẩm và thiết kế lớp AI
 
@@ -310,7 +315,7 @@ Team 4 người, mỗi người đảm nhận một track độc lập, phối h
 
 ---
 
-### 👤 Member 2 — AI Engineering & Backend Core
+### 👤 Phùng Hữu Uy — AI Engineering & Backend Core
 
 **Trách nhiệm chính:** Xây dựng AI pipeline và backend APIs
 
@@ -331,7 +336,7 @@ Team 4 người, mỗi người đảm nhận một track độc lập, phối h
 
 ---
 
-### 👤 Member 3 — Backend & Data
+### 👤 Nguyễn Nhật Quang — Backend & Data
 
 **Trách nhiệm chính:** Database, cart/order flow, backend APIs còn lại
 
@@ -352,7 +357,7 @@ Team 4 người, mỗi người đảm nhận một track độc lập, phối h
 
 ---
 
-### 👤 Member 4 — Frontend & DevOps
+### 👤 Lương Trung Đức — Frontend & DevOps
 
 **Trách nhiệm chính:** UI chat interface và infrastructure
 

@@ -4,6 +4,8 @@ Thin SPEC không phải PRD đầy đủ. Đây là bản cam kết đủ rõ đ
 
 ## 1. Track, product/app và user
 
+**Tên nhóm:** C1-Nhóm3  
+**Thành viên:** Nguyễn Văn Dưỡng (2A202600967) · Phùng Hữu Uy (2A202600886) · Nguyễn Nhật Quang (2A202600813) · Lương Trung Đức (2A2020600704)  
 **Track:** Tài chính cá nhân  
 **Product/app thật:** MoMo — Moni (app được mổ xẻ; prototype là giải pháp thay thế standalone)  
 **User cụ thể:** Người đi làm (22–35 tuổi) dùng MoMo hằng ngày, muốn quản lý chi tiêu cá nhân nhưng không duy trì được thói quen ghi chép vì mọi tool hiện tại đều có friction cao  
@@ -73,3 +75,4 @@ Owner kiểm thử path này là: Nguyễn Văn Dưỡng.
 | Nguyễn Văn Dưỡng | Prototype (chat interface + AI extraction logic) | Code chạy được, README hướng dẫn chạy |
 | Phùng Hữu Uy | Research / evidence bổ sung + SPEC hoàn thiện | evidence-pack-template.md đã điền đủ |
 | Nguyễn Nhật Quang | Test failure path + demo script | Test cases ghi rõ input/output thực tế, script demo 3 phút |
+| Lương Trung Đức | Backend/API + tích hợp demo | API chạy được, luồng demo kết nối được với prototype |

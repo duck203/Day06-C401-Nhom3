@@ -4,6 +4,19 @@
 
 ---
 
+## Thông tin nhóm
+
+**Tên nhóm:** C1-Nhóm3
+
+| Họ tên | MSSV |
+|---|---|
+| Nguyễn Văn Dưỡng | 2A202600967 |
+| Phùng Hữu Uy | 2A202600886 |
+| Nguyễn Nhật Quang | 2A202600813 |
+| Lương Trung Đức | 2A2020600704 |
+
+---
+
 ## Mục tiêu cuối ngày
 
 Demo được flow này:
@@ -46,7 +59,7 @@ User gõ tin nhắn → Yumi hiểu ý định → Gợi ý món ăn phù hợp 
 
 ---
 
-### 👤 Member 1 — AI Engineer (Backend AI)
+### 👤 Nguyễn Văn Dưỡng — AI Engineer (Backend AI)
 
 **Nhiệm vụ:** Xây dựng lớp AI — trái tim của Yumi
 
@@ -80,7 +93,7 @@ backend/
 
 ---
 
-### 👤 Member 2 — Backend Engineer
+### 👤 Phùng Hữu Uy — Backend Engineer
 
 **Nhiệm vụ:** API server, dữ liệu, giỏ hàng
 
@@ -117,7 +130,7 @@ backend/
 
 ---
 
-### 👤 Member 3 — Frontend (Chat UI)
+### 👤 Nguyễn Nhật Quang — Frontend (Chat UI)
 
 **Nhiệm vụ:** Giao diện chat chính
 
@@ -161,7 +174,7 @@ frontend/
 
 ---
 
-### 👤 Member 4 — Frontend (Cart + Integration)
+### 👤 Lương Trung Đức — Frontend (Cart + Integration)
 
 **Nhiệm vụ:** Giỏ hàng, onboarding, kết nối toàn bộ
 

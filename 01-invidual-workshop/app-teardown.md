@@ -12,6 +12,7 @@ Mục tiêu không phải chấm "UI đẹp hay xấu". Mục tiêu là dùng s�
 - Nguyễn Văn Dưỡng — 2A202600967
 - Phùng Hữu Uy — 2A202600886
 - Nguyễn Nhật Quang — 2A202600813
+- Lương Trung Đức - 2A2020600704
 
 **Sản phẩm chọn:** MoMo — Moni
 
